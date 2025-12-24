@@ -37,7 +37,10 @@ public class Employee {
 	    public String getDepartment() { return department; }
 	    public void setDepartment(String department) { this.department = department; }
 
-	    public String getDesignation() { return designation; }
+	    public String getDesignation() { 
+	    	if(salary<30000)return "Trainee Developer";
+	    	else if(salary<=70000)return "Senior Developer";
+	    	else return "Manager";}
 	    public void setDesignation(String designation) { this.designation = designation; }
 
 	    public double getSalary() { return salary; }
